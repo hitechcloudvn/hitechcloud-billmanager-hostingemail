@@ -1,0 +1,7 @@
+parameters:
+  level: 6
+  paths:
+    - tests
+    - processing/pmhitechcloudhostingemail
+  bootstrapFiles:
+    - lib/hitechcloud-billmanager-hostingemail/vendor/autoload.php
